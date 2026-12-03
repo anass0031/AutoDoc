@@ -1,0 +1,459 @@
+﻿id;question;relevant_passage;hard_negative_passage;document_id;page_number;verdict (valide/invalide);commentaire
+de5dc1320a0d;Quelles sont les conditions nécessaires pour utiliser l'air conditionné sur un Dacia Duster 2 ?;"1 3 Mise en service ou arrêt de l’air conditionné
+La commande 4 permet de mettre en service (témoin allumé) ou d’arrêter (témoin éteint) le fonctionnement de l’air conditionné.
+La mise en service ne peut pas être effectuée si la commande 3 est positionnée sur 0.
+L’utilisation de l’air conditionné permet :
+– d’abaisser la température intérieure
+de l’habitacle ;
+– d’éliminer la buée plus rapidement.
+L’air conditionné ne fonctionne pas lorsque la température extérieure est basse.";"Conseils pour minimiser la consommation et donc aider à préserver l’environnement Roulez aérateurs ouverts et vitres fermées. Si le véhicule est resté stationné en pleine chaleur ou en plein soleil, pensez à l’aérer quelques minutes pour chasser l’air chaud avant de démarrer.
+Entretien Consultez le document d’entretien de votre véhicule pour connaître les périodicités de contrôle.
+Conseils d’utilisations
+Dans certains cas (air conditionné arrêté, recyclage d’air activé, vitesse de ventilation nulle ou faible...), vous pouvez constater l’apparition de buée sur les vitres et le pare-brise du véhicule. En cas de buée, utilisez la fonction « voir clair » pour l’éliminer puis privilégiez l’usage de l’air conditionné en mode automatique pour éviter sa formation.
+Utilisez l’air conditionné régulièrement, même par temps froid, faitesle fonctionner au moins une fois par mois pendant environ 5 minutes.
+Véhicules équipés du mode ECO
+Une fois activé, le mode ECO peut réduire les performances de la climatisation automatique. Reportezvous au paragraphe « Conseils de conduite, ECO conduite » en chapitre 2.";dacia_duster_nu1271;213;;
+2bbaf0f8157c;Quel type de carburant doit-on utiliser pour le moteur 1.0 TCe de ma Dacia Sandero 3 ?;"INFORMATIONS VÉHICULE
+Caractéristiques moteurs
+Versions 1.0 12V 1.0 TCe Hybrid 1.5 dCi
+Type moteur (voir plaque moteur)
+B4D H4Dt H5D H4M 5DH K9K Turbo
+Cylindrée (cm³) 999 1598 - 1 461
+Type de carburant Indice d’Octane
+Essence Carburant sans plomb impérativement, d’indice d’octane tel que précisé sur l’étiquette située dans la trappe à carburant → 129.
+Gazole L’étiquette située dans la trappe à carburant vous indique les carburants autorisés.
+Bougies
+N’utilisez que les bougies spécifiées pour le moteur de votre véhicule. Leur type doit être indiqué sur une étiquette collée dans le compartiment moteur, sinon consultez le Représentant de la marque. Le montage de bougies non spécifiées peut entraîner la détérioration de votre moteur.
+- -";"Utilisez un carburant de bonne qualité respectant les normes en vigueur particulières à chaque pays et impérativement conforme aux indications portées sur l’étiquette C située dans la trappe à carburant → 345. Version essence Utilisez impérativement de l’essence sans plomb. L’indice d’octane (RON) doit être conforme aux indications portées sur l’étiquette C située dans la trappe à carburant → 345. Version Diesel Utilisez impérativement du gazole conforme aux indications portées sur l’étiquette C située dans la trappe à carburant → 345. Carburants conformes aux normes européennes avec lesquels les moteurs des véhicules commercialisés en Europe sont compatibles → 345. Pour un remplissage carburant, le moteur doit être arrête (et non pas seulement en veille pour les véhicules équipés de la fonction Stop and Start) : coupez impérativement le contact → 142, → 144. Risque d’incendie. Ne pas mélanger d’essence (sans plomb ou E85) au gazole, même en faible quantité. Ne pas utiliser de carburant à base d’éthanol si votre véhicule n’y est pas adapté. Ne pas ajouter de réactif au carburant, vous risquez d’endommager le moteur → 16. Si vous voulez ajouter un additif au carburant, utilisez un produit agréé par nos Services Techniques. Consultez un Représentant de la marque. Toute intervention ou modification sur le système d’alimentation carburant (boîtiers électroniques, câblages, circuit carburant, injecteur, capots de protection…) est rigoureusement interdite en raison des risques qu’elle peut présenter pour votre sécurité (sauf par le personnel qualifié du Réseau de la marque). Lors des interventions à proximité du moteur, celui-ci peut être chaud. De plus le motoventilateur peut se mettre en route à tout ins-
+tant.";dacia_sandero3_nu1449;349;;
+3c72feea8e3d;La fonction limiteur de vitesse affecte-t-elle le système de freinage ?;"Conduite
+Lorsqu’une vitesse limitée est mémorisée, tant que cette vitesse n’est pas atteinte, la conduite est similaire à celle d’un véhicule non équipé d’un limiteur de vitesse.
+Dès que vous atteignez la vitesse enregistrée, toute action sur la pédale d’accélérateur ne permettra pas le dépassement de la vitesse programmée sauf en cas de besoin (voir paragraphe « Dépassement de la vitesse limitée »).
+RÉGULATEUR-LIMITEUR DE VITESSE : fonction limiteur (2/3)
+La fonction limiteur de vitesse n’agit en aucun cas sur le système de freinage.
+2 3";"LIMITEUR DE VITESSE
+En agissant sur le contrôle moteur et sur le système de freinage, le limiteur de vitesse est une fonction qui vous aide à ne pas dépasser une vitesse de roulage que vous aurez choisie, appelée vitesse limitée. La fonction limiteur de vitesse est activable de 0 km/h à 150 km/h ou, suivant véhicule, jusqu’à 170 km/h.
+Mode ECO activé, la vitesse limitée ne peut pas dépasser la vitesse maximale du mode ECO → 188.
+Commandes
+Commande A
+1. Contacteur de sélection/désélection des assistances de conduite, suivant véhicule : – l'active driver assist ; – le régulateur de vitesse adaptatif ; – le régulateur de vitesse ; – le limiteur de vitesse ; – OFF.
+2. Mise en veille de la fonction (avec mémorisation de la vitesse limitée) (0).
+3. Rappel de la vitesse limitée mémorisée (RES).
+– Vers le haut : activation, variation croissante de la vitesse limitée ou mémorisation de la vitesse courante (SET/+). – Vers le bas : activation, variation décroissante de la vitesse limitée ou mémorisation de la vitesse courante (SET/-).
+5. Bouton contextuel (suivant véhicule) : adaptation de la consigne de vitesse aux limitations de vitesse dé-
+tectées
+[pictogramme] → 235.
+Suivant véhicule, vous pouvez associer au limiteur de vitesse, la fonction « Détection de panneaux de signalisation routière » → 235 par appui sur le contacteur 5 .
+Lorsque le mode « OFF » est sélectionné avant la coupure du contact, la fonction « Limiteur de vitesse » sera activée par défaut au prochain démarrage du véhicule.
+Conduite
+Lorsqu’une vitesse limitée est prise en compte, tant que cette vitesse n’est pas atteinte, la conduite est si-";dacia_sandero2_nu993;111;;
+51fd40928ed5;Quel type de lampe doit-on utiliser pour l'éclaireur de plaque d'immatriculation ?;"FEUX, ÉCLAIRAGES : REMPLACEMENT DES LAMPES
+Éclaireurs plaque d’immatriculation 8
+– Déclippez l’éclaireur en pressant la languette 9 ; – retirez le couvercle de l’éclaireur pour accéder à la lampe. Type de lampe : W5W .
+Les lampes sont sous pression et peuvent éclater lors du remplacement. Risque de blessures.
+Éclaireurs plaque d’immatriculation à LED 10
+(suivant véhicule) Consultez un Représentant de la marque.
+Répétiteurs latéraux à LED 11
+(suivant véhicule) Consultez un Représentant de la marque.
+Les lampes sont sous pression et peuvent éclater lors du remplacement. Risque de blessures.";"FEUX ARRIÈRE : remplacement des lampes (6/6)
+Éclaireur de plaque d’immatriculation 25
+Déclippez l’éclaireur 25 en pressant la languette 26 à l’aide d’un outil type tournevis plat.
+Déclippez le diffuseur 27 et sortez la lampe 28.
+Type de la lampe 28 : W5W.
+Toutefois, du fait de leur accessibilité réduite, nous vous conseillons de faire remplacer ces lampes par un Représentant de la marque.
+Les lampes sont sous pression et peuvent éclater lors du remplacement.
+Risque de blessures.";renault_clio5_nu1457;368;;
+0a216fa55beb;Comment brancher la bouteille de gonflage sur le compresseur pour le Dacia Sandero 2 ?;"KIT DE GONFLAGE DES PNEUMATIQUES (2/3)
+Véhicule équipé d’un avertisseur de perte de pression des pneumatiques En cas de sous-gonflage (crevaison,
+sous-gonflage...), le témoin [pictogramme] s’allume au tableau de bord, reportez-vous au paragraphe « Avertisseur de perte de pression des pneumatiques » en chapitre 2.
+Pour tous véhicules, moteur tournant, frein de parking serré : – Déroulez le tuyau de la bouteille ; – branchez le tuyau 3 du compresseur
+à l’arrivée de la bouteille 8 ; – suivant véhicule, connectez ou
+vissez la bouteille 8 sur le compresseur au niveau de l’empreinte 7 de bouteille ; – dévissez le bouchon de valve de la
+roue concernée et vissez-y l’embout de gonflage de la bouteille 1 ; – déconnectez tout accessoire pré-
+cedement branché sur les prises accessoires du véhicule; – branchez l’embout 2 impérative-
+ment dans la prise accessoires du véhicule ; – appuyez sur l’interrupteur 4 pour
+gonfler le pneumatique à la pression préconisée (reportez-vous au paragraphe « Pression de gonflage des pneumatiques ») ;";"KIT DE GONFLAGE DES PNEUMATIQUES (3/3)
+Une fois le pneumatique correctement gonflé, retirez le kit : dévissez lentement l’embout de gonflage 1 de manière à éviter la projection de produit et stockez la bouteille dans un emballage plastique pour éviter l’écoulement du produit.
+– Collez l’étiquette de préconisation de
+conduite sur un emplacement visible par le conducteur sur la planche de bord.
+– Rangez le kit.
+– À la fin de la première opération de
+gonflage, le pneu fuira toujours, il est impératif de réaliser un roulage pour colmater le trou.
+– Démarrez sans délai et roulez entre
+20 et 60 km/h de manière à répartir le produit uniformément dans le pneu et après 3 kilomètres de roulage, arrêtez-vous pour contrôler la pression.
+– Si la pression est supérieure à
+1,3 bar, mais inférieure à celle préconisée, réajustez-la (reportez-vous à l’étiquette collée sur le chant de porte conducteur), sinon faites appel à un Représentant de la marque : la réparation n’est pas possible.";dacia_sandero2_nu993;189;;
+c66eff4edc2e;Quelle est la différence entre les distances affichées sur l'écran et la réalité lors de l'avancement vers une forte pente descendante ?;"Avancer ou reculer vers une forte pente ascendante Les repères gabarit fixe 15 indiquent des distances plus proches qu’en réalité. De ce fait, les objets qui apparaissent à l’écran sont en réalité plus éloignés sur la pente. Par exemple, si l’écran affiche un objet en D , la distance réelle de l’objet se situe en E .
+Avancer ou reculer vers une forte pente descendante Les repères du gabarit fixe 15 indiquent des distances plus éloignées qu’en réalité.";"AIDES AU STATIONNEMENT
+Différence entre la distance prévue et la distance réelle
+Avancer ou reculer vers une forte pente ascendante
+Les repères gabarit fixe 6 indiquent des distances plus proches qu’en réalité. De ce fait, les objets qui apparaissent à l’écran sont en réalité plus éloignés sur la pente. Par exemple, si l’écran affiche un objet en D , la distance réelle de l’objet se situe en E .
+Avancer ou reculer vers une forte pente descendante
+Les repères du gabarit fixe 6 indiquent des distances plus éloignées qu’en réalité. De ce fait, les objets qui apparaissent à l’écran sont en réalité plus proches sur la pente. Par exemple, si l’écran affiche un objet en G , la distance réelle de l’objet se situe en F .
+Avancer ou reculer près d’un objet saillant
+La position H paraît plus éloignée que la position J affichée à l’écran. La position H est toutefois à la même distance que la position K . La trajectoire indiquée par les gabarits fixe et mobile ne prend pas en compte la proéminence de l’objet (hauteur). Aussi, le véhicule peut heurter l’objet lorsque vous reculez vers la position K .";renault_clio5_nu1457;286;;
+97f154376def;Quelle position de la commande 3 doit-on choisir pour arrêter complètement le système de ventilation ?;"CHAUFFAGE, VENTILATION, AIR CONDITIONNÉ (1/4)
+2 3 4
+1 5
+Commandes La présence des commandes dépend de l’équipement du véhicule.
+1 Répartition de l’air.
+2 Dégivrage/désembuage de la lunette arrière et, suivant véhicule, des rétroviseurs et du pare-brise.
+3 Réglage de la vitesse de ventilation.
+4 Mise en service ou arrêt de l’air conditionné.
+5 Réglage de la température de l’air.
+6 Mise en service du mode isolation de l’habitacle/recyclage d’air.
+Réglage de la vitesse de ventilation
+Manœuvrez la commande 3
+de 0 à 4 ou, suivant véhicule,à [pictogramme] . Plus la commande est positionnée vers la droite, plus la quantité d’air pulsé est grande. Si vous désirez fermer complètement l’entrée et arrêter l’installation, placez la commande 3 sur 0.
+Le système est arrêté : la vitesse de ventilation de l’air dans l’habitacle est nulle (véhicule à l’arrêt), vous pouvez néanmoins ressentir un faible débit d’air lorsque le véhicule roule.
+L’utilisation prolongée de cette commande en position 0 peut entraîner une formation de buée sur les vitres latérales et le pare-brise et des désagréments dus à un air non renouvelé dans l’habitacle.";"Informations et conseils d’utilisation → 257.
+Réglage de la température de l’air
+Tournez la commande 5 en fonction de la température désirée. Plus le curseur est dans le rouge, plus la température est élevée.
+Réglage de la vitesse de ventilation
+Manœuvrez la commande 3 de 0 à 4. Plus la commande est positionnée vers la droite, plus la quantité d’air pulsé est grande. Si vous désirez arrêter complètement l’entrée de l’air dans l’habitacle, placez la commande 3 sur 0. Le système est arrêté : la vitesse de ventilation de l’air dans l’habitacle est nulle (véhicule à l’arrêt), vous pouvez néanmoins ressentir un faible débit d’air lorsque le véhicule roule.
+L’utilisation prolongée de cette commande en position 0 peut entraîner une formation de buée sur les vitres latérales et le pare-brise et des désagréments dus à un air non renouvelé dans l’habitacle.
+Mise en service du mode isolation de l’habitacle/recyclage d’air
+La mise en fonction est confirmée par l’allumage du témoin 7 . Dans ces conditions, l’air est pris dans l’habitacle et il est recyclé sans admission d’air extérieur.
+L’utilisation prolongée du recyclage d’air peut entraîner une formation de buée sur les vitres latérales et le pare-brise et des désagréments dus à un air non renouvelé dans l’habitacle. Il est donc conseillé de repasser en fonctionnement normal (air extérieur) en amenant la commande 6 vers la droite dès que le recyclage d’air n’est plus nécessaire.";dacia_duster_nu1271;211;;
+f358fdec52c1;Quelle action doit-on impérativement effectuer par un professionnel pour la batterie du Dacia Duster 2 ?;"APPEL D’URGENCE (3/3)
+Le système fonctionne avec une batterie dédiée. La durée de vie de la batterie est d’environ 4 ans (le témoin 1 s’allume en rouge pour vous en avertir). Consultez un Représentant de la marque.
+Afin de garantir votre sécurité et le bon fonctionnement du système, toute intervention sur la batterie (démontage, débranchement...) doit impérativement être effectuée par un professionnel spécialisé.
+Risque de brûlures par chocs électriques.
+Respectez impérativement les périodicités de remplacement mentionnées dans le document d’entretien sans les dépasser.
+La batterie étant spécifique, veillez à la faire remplacer par une batterie équivalente.
+Faites appel à un Représentant de la marque.
+Anomalies de fonctionnement
+Dans certains cas, l’appel d’urgence peut ne pas fonctionner (ex. : batterie faible...).
+Lorsque le système détecte une anomalie de fonctionnement, le témoin 1 s’allume en rouge pendant plus de 30 minutes, consultez au plus tôt un Représentant de la marque.";"BATTERIE (2/2)
+Étiquette A
+Respectez les indications portées sur la batterie :
+– 2 Flamme nue interdite et défense de
+fumer ;
+– 3 Protection obligatoire de la vue ;
+– 4 Tenir éloigné des enfants ;
+– 5 Matières explosives ;
+– 6 Se reporter à la notice ;
+– 7 Matières corrosives.
+Lors des interventions à proximité du moteur, celuici peut être chaud. De plus le motoventilateur peut se mettre en route à tout instant. Le
+témoin [pictogramme] présent dans le compartiment moteur vous le rappelle.
+Risque de blessures.
+A 2 3 4
+5 6 7
+Remplacement de la batterie
+Afin de garantir votre sécurité et le bon fonctionnement des équipements électriques du véhicule (feux, essuie-vitre, assistance de freinage...), toutes interventions sur la batterie (démontage, débranchement...) doivent impérativement être effectuées par un professionnel spécialisé.
+Risque de brûlures par chocs électriques.
+Respectez impérativement les périodicités de remplacement mentionnées dans le document d’entretien sans les dépasser.
+La batterie étant spécifique, veillez à la faire remplacer par une batterie équivalente.
+Faites appel à un Représentant de la marque.";dacia_duster_nu1271;205;;
+b3518a86d44d;Quels objets peuvent être déformés sur l'écran de la caméra ?;"AIDES AU STATIONNEMENT
+Réglages
+Véhicule à l’arrêt, moteur allumé, depuis l’écran multimédia 2 , vous pouvez ajouter ou supprimer les gabarits et régler les paramètres de l’image de la caméra (luminosité, contraste...). Pour plus d’informations, reportez-vous à la notice multimédia.
+Anomalies de fonctionnement
+Au passage de la marche arrière, lorsque le système détecte une anomalie de fonctionnement, un écran noir s’affiche temporairement à l’écran multimédia 2 . Cela peut provenir d’une anomalie de la caméra ou de l’écran (netteté,
+image fixe, ralentissement de la transmission...). Si l’affichage temporaire de l’écran noir persiste consultez un Représentant de la marque.
+Cette fonction est une aide supplémentaire. Elle ne peut donc, en aucun cas, remplacer la vigilance, ni la responsabilité du conducteur. Le conducteur doit toujours être attentif aux événements soudains qui peuvent intervenir durant la conduite : veillez donc toujours à ce qu’il n’y ait pas d’obstacles mobiles, trop petits ou trop fins (tels qu’un enfant, un animal, une poussette, un vélo, une pierre, un piquet…) dans la zone d’angle mort lors de la manœuvre.
+L’écran représente une image inversée comme dans un rétroviseur. Les gabarits sont une représentation projetée sur sol plat. Cette information est à ignorer lorsqu’elle se superpose à un objet vertical ou posé au sol. Les objets qui apparaissent sur le bord de l’écran peuvent être déformés. En cas de trop forte luminosité (neige, véhicule au soleil…), la vision de la caméra peut être perturbée. Lorsque le coffre est ouvert ou mal fermé, le message « Coffre ouvert » apparaît sur l’écran multimédia.";"Du fait de la représentation combinée des caméras :
+– les objets de dimensions élevées (trottoir, véhicule...) peuvent apparaître déformés sur la vue plongeante ; – les objets qui se trouvent audessus du véhicule ne sont pas affichés.";dacia_sandero3_nu1449;241;;
+763581c4ec3b;Quelle pression de gonflage doit-on utiliser pour réinitialiser le système ?;"Conditions de fonctionnement
+Le système doit-être réinitialisé avec une pression de gonflage égale à celle inscrite sur l’étiquette de pressions de gonflage des pneumatiques, sinon il pourrait ne pas donner un avertissement fiable en cas de perte de pression importante. Reportez-vous au paragraphe « Pressions de gonflage des pneumatiques » en chapitre 4.
+Dans les situations suivantes, le système risque d’intervenir à retardement ou de ne pas fonctionner correctement :
+– système non réinitialisé après un re-
+gonflage ou toute opération sur les roues ; – système mal réinitialisé : pressions
+de gonflage différentes des pressions recommandées ; – modification importante de la charge
+ou répartition de la charge sur un côté du véhicule ; – conduite sportive avec forte accélé-
+ration ; – circulation sur chaussée enneigée
+ou glissante ; – circulation avec des chaines à
+neige ;
+– montage d’un seul pneu neuf ; – utilisation de pneumatiques non
+homologués par le réseau de la marque. – ...
+Cette fonction est une aide supplémentaire à la conduite.
+Cependant, la fonction n’intervient pas à la place du conducteur. Elle ne peut donc, en aucun cas, remplacer la vigilance, ni la responsabilité du conducteur.
+Vérifiez la pression des pneumatiques, y compris la roue de secours, une fois par mois.";"Conditions de fonctionnement
+Le système doit être réinitialisé avec une pression de gonflage égale à celle inscrite sur l’étiquette de pressions de gonflage des pneumatiques, sinon il pourrait ne pas donner un avertissement fiable en cas de perte de pression importante. Reportez-vous au paragraphe « Pressions de gonflage des pneumatiques » en chapitre 4.
+Dans les situations suivantes, le système risque d’intervenir à retardement ou de ne pas fonctionner correctement :
+– système non réinitialisé après un re-
+gonflage ou toute opération sur les roues ; – système mal réinitialisé : pressions
+de gonflage différentes des pressions recommandées ; – modification importante de la charge
+ou répartition de la charge sur un côté du véhicule ; – conduite sportive avec forte accélé-
+ration ; – circulation sur chaussée enneigée
+ou glissante ; – circulation avec des chaînes à
+neige ;
+– montage d’un seul pneumatique
+neuf ; – utilisation de pneumatiques non
+homologués par le réseau de la marque ; – ...
+Cette fonction est une aide supplémentaire à la conduite.
+La fonction n’intervient pas à la place du conducteur. Elle ne peut donc, en aucun cas, remplacer la vigilance, ni la responsabilité du conducteur.
+Vérifiez la pression des pneumatiques, y compris la roue de secours, une fois par mois.";dacia_sandero2_nu993;99;;
+985b69318a1d;Quel conseil de sécurité doit-on suivre lors du réglage des rétroviseurs ?;"RÉTROVISEURS
+suiveur, basculez le petit levier 4 situé derrière le rétroviseur.
+Pour des raisons de sécurité, effectuez ces réglages véhicule à l’arrêt.
+Les objets observés dans les miroirs des rétroviseurs sont en réalité plus proches qu’ils ne le paraissent. Pour votre sécurité, prenez-le en compte pour apprécier correctement la distance avant toute manœuvre.";"RÉTROVISEURS
+cule suiveur, basculez le petit levier 4 situé derrière le rétroviseur. Rétroviseur sans levier 4 Le rétroviseur fonce automatiquement lorsque vous êtes suivi par un véhicule éclairé ou en cas de forte luminosité.
+Pour des raisons de sécurité, effectuez ces réglages véhicule à l’arrêt.
+Les objets observés dans les miroirs des rétroviseurs sont en réalité plus proches qu’ils ne le paraissent. Pour votre sécurité, prenez-le en compte pour apprécier correctement la distance avant toute manœuvre.";dacia_sandero3_nu1449;118;;
+5392ff0949e1;Quelles précautions faut-il prendre lors de l'utilisation des balais d'essuie-vitres ?;"BALAIS D’ESSUIE-VITRES : REMPLACEMENT
+Surveillez l’état des balais d’essuie-vitre. Leur durée de vie dépend de vous :
+– nettoyez les balais, le parebrise et la lunette arrière régulièrement avec de l’eau savonneuse ; – ne les utilisez pas lorsque le pare-brise ou la lunette arrière sont secs ; – décollez-les du pare-brise ou de la lunette arrière lorsqu’ils n’ont pas fonctionné depuis longtemps.
+Balai d’essuie-vitre arrière 5
+La manette en position arrêt (désactivée) : – soulevez le bras d’essuie-vitre 6 ; – faites pivoter le balai 5 (mouvement B ) jusqu’à le déclipper ; – dégagez le balai en tirant sur celuici. Remontage Pour remonter le balai d’essuie-vitre, procédez dans le sens inverse. Assurez-vous du bon verrouillage du balai.
+Surveillez l’état des balais d’essuie-vitre.
+– nettoyez les balais, le parebrise et la lunette arrière régulièrement avec de l’eau savonneuse ; – ne les utilisez pas lorsque le pare-brise ou la lunette arrière sont secs ; – décollez-les du pare-brise ou de la lunette arrière lorsqu’ils n’ont pas fonctionné depuis longtemps.";"Précautions – En cas de gel, vérifiez, avant la première mise en marche de l’essuievitre, si les balais ne sont pas collés. Si vous actionnez l’essuie-vitre alors que les balais sont bloqués par le gel, vous risquez d’endommager aussi bien le balai que le moteur d’essuievitre. – N’actionnez pas les essuie-vitres sur vitre sèche, cela entraîne l’usure ou la détérioration prématurée des balais.
+Position particulière de l’essuyage avant (position service)
+Cette position permet de lever les balais pour pouvoir les écarter du pare-brise. Elle peut être utile pour : – nettoyer les balais ; – dégager les balais du pare-brise par temps hivernal ; – remplacer les balais → 376. Moteur à l’arrêt ou allumé, levez deux fois de suite la manette 1 en position A (fonction balayage unique). Les balais s’arrêtent dans une position dégagée du capot. Pour ramener les balais en position abaissée, contact mis, assurez-vous
+que les balais sont rabattus sur le pare-brise puis ramenez la manette 1 sur la position A (balayage unique). Avant de mettre le contact, rabattez les essuie-vitres sur le pare-brise sinon il y a un risque d’endommagement du capot ou des essuie-vitres lors de la mise en marche des essuie-vitres.
+Avant toute action sur le pare-brise (lavage du véhicule, dégivrage, nettoyage du parebrise…) ramenez la manette 1 en position B (arrêt). Risque de blessures et/ou de détériorations.
+En cas d’obstacles présents sur le pare-brise (saletés, neige, gel...), dégagez le pare-brise (y compris la zone centrale située derrière le rétroviseur intérieur) avant de mettre en route les essuie-vitres (risque d’échauffement du moteur). Si un obstacle empêche le mouvement d’un balai, celui-ci peut s’arrêter. Retirez l’obstacle et réactiver l’essuie-vitre avec la manette d’essuyage.";renault_clio5_nu1457;373;;
+42459976b740;Quelle couleur prend le témoin lorsque la batterie de traction atteint environ 7 % de charge ?;"ORDINATEUR DE BORD
+Témoin de branchement du cordon de charge 11
+Il s’allume dès que le cordon de charge est branché au véhicule. Niveau de charge 12 La jauge indique la quantité d’énergie restante. Temps de charge restant 13 Taux de charge de la batterie de traction 14 Seuil de réserve Suivant véhicule, lorsque la batterie de traction atteint environ 7 % ou environ 12 % de charge, la jauge et le té-
+moin 15
+[pictogramme] s’allument en jaune, accompagnés d’un signal sonore. Pour optimiser votre autonomie → 190. Seuil d’immobilisation imminente Suivant véhicule, lorsque le niveau de charge atteint 4 % environ ou environ 6 %, un signal sonore retentit de nouveau et la jauge s’allume en rouge ou, suivant véhicule, 30 secondes après l'allumage de la jauge en rouge. Suivant véhicule, lorsque le niveau de charge atteint 3,5 % ou environ 5 %, la valeur de l’autonomie n’est plus affichée. Les performances moteur diminuent progressivement jusqu’à l’immobilisation du véhicule → 369.";"[pictogramme] Témoin de jauge de la batterie de traction Il s'allume en jaune lorsque le niveau de charge de la batterie de traction atteint le seuil de réserve.
+[pictogramme] Témoin de défaillance de la batterie de traction S’il s’allume, accompagné du té-
+moin
+[pictogramme] , il signale un défaut lié au fonctionnement de la batterie de traction. Consultez rapidement un Représentant de la marque.
+[pictogramme] Témoin de charge de batterie 12 volts
+S’il s’allume accompagné du témoin
+[pictogramme] et d’un signal sonore, cela indique une surcharge ou une décharge du circuit électrique → 353.
+[pictogramme] Témoin de performance limitée Il s'allume lorsque la batterie de traction ne délivre temporairement pas sa puissance nominale. Durant ce temps, les performances du véhicule sont réduites. Adoptez une conduite plus souple jusqu'à ce que le témoin s'éteigne.
+[pictogramme] Témoin de branchement du cordon de charge Il s’allume dès que le cordon de charge est branché au véhicule → 20.";renault_megane_etech_nu1402;141;;
+54720b5a2869;Quels types de manœuvres peut effectuer le système d'aide à l'stationnement du Renault Captur 2 ?;"AIDES AU STATIONNEMENT
+En cas de choc sur le soubassement du véhicule lors d’une manœuvre (exemple : contact avec une borne, un trottoir surélevé ou tout autre mobilier urbain), vous pouvez endommager le véhicule (exemple : déformation d’un essieu). Afin d’éviter tout risque d’accident, faites contrôler votre véhicule par un Représentant de la marque.
+Localisation des détecteurs à ultrasons 1
+Veillez à ce que la zone des détecteurs ultrasons indiquée par les flèches 1 ne soit pas occultéé (saleté, boue, neige, plaque d’immatriculation mal fixée/mal posée…), choquée, modifiée (y compris peinture...) ou masquée par tout accessoire monté à l'arrière et, suivant véhicule, à l'avant ou sur les côtés de votre véhicule.
+Mise en service
+Véhicule à l’arrêt, ou roulant à moins de 30 km/h environ, vous disposez
+de plusieurs moyens d’activation pour accéder à la fonction : – via l’écran multimédia 4 , depuis le Monde « Véhicule » 2 , appuyez sur le menu « Aides à la conduite » 3 , puis l'onglet « Parking » pour accéder au menu d'aide au stationnement ; – via le widget « Parking mains libres » (si préalablement paramétré ) ; – via le bouton « Favoris » du volant (si préalablement paramétré). Pour plus d'informations, reportezvous à la notice multimédia.
+Choix de la manœuvre
+Le système peut réaliser trois types de manœuvres : – stationnement du véhicule dans une place en créneau ou en bataille ; – sortie de stationnement du véhicule d’une place en créneau. Depuis l’écran multimédia 4 , sélectionnez la manœuvre à effectuer sur l'affichage. Nota : au démarrage du véhicule ou après une manœuvre en créneau réussie à l’aide du système, la manœuvre par défaut proposée par le système est l’aide à la sortie de place en créneau.";"AIDES AU STATIONNEMENT
+Dans les autres cas, la manœuvre par défaut est paramétrable depuis l’écran multimédia 4 . Pour plus d’informations, reportezvous à la notice multimédia.
+La mise en marche du système s’accompagne de l’activation de l’aide au parking et, pour les véhicules qui en sont équipés, de la caméra de recul ou de la caméra 360° pour vous aider dans la manœuvre → 303, → 292, → 295.
+Fonctionnement
+Cette fonction est une aide supplémentaire à la conduite. Elle ne peut donc, en aucun cas, remplacer la vigilance (soyez toujours prêt à freiner en toutes circonstances), ni la responsabilité du conducteur lors des manœuvres.
+Pendant les phases de manœuvre, le volant peut tourner rapidement : ne pas mettre les mains à l’intérieur, et veiller à ce que rien ne se prenne dedans.
+Lors des manœuvres de stationnement, veuillez suivre les instructions données à l’écran du multimédia. Un retard dans l’application ou le non-respect des consignes peut entraîner l’annulation de la manœuvre ou aboutir à un stationnement non optimal.";renault_captur_nu1466;313;;
+2a417f5ef638;Quelle action faut-il effectuer si le témoin d’alerte de température du liquide de refroidissement devient rouge ?;"[pictogramme] Témoin d’alerte de couleur orange
+Il s’allume à la mise sous contact puis s’éteint dès que le moteur tourne. Il peut s’allumer conjointement à d’autres témoins au tableau de bord.
+Il nécessite un arrêt au plus tôt chez un Représentant de la marque en conduisant avec ménagement. Le non-respect de cette préconisation risque d’entraîner un endommagement du véhicule.
+Témoin d’alerte de température du liquide de refroidissement
+Il s’allume en bleu à la mise sous contact ou au démarrage du moteur.
+S’il devient rouge, arrêtez-vous et laissez tourner le moteur au ralenti une ou deux minutes.
+La température doit s’abaisser et le témoin s’éteindre ou repasser au bleu. Sinon arrêtez le moteur. Laissez-le refroidir avant de vérifier le liquide de refroidissement.
+Faites appel à un Représentant de la marque. [pictogramme]
+Témoin de pied sur la pédale de frein
+Il s’allume lorsqu’un appui sur la pédale de frein est requis.
+La présence et le fonctionnement des témoins DÉPENDENT DE L’ÉQUIPEMENT ET DU PAYS.";"[pictogramme] Témoin d’alerte de température du liquide de refroidissement Il s’allume en bleu à la mise sous contact ou au démarrage du moteur. S’il devient rouge, arrêtez-vous et laissez tourner le moteur au ralenti une ou deux minutes. La température doit s’abaisser et le témoin repasser au bleu. Sinon arrêtez le moteur. Laissez-le refroidir avant de vérifier le liquide de refroidissement. Faites appel à un Représentant de la marque.
+[pictogramme] Témoin du limiteur de vitesse → 239
+[pictogramme] Témoin du régulateur de vitesse → 243
+[pictogramme] Témoin du régulateur de vitesse adaptatif → 247
+[pictogramme] Témoin du système centrage dans la voie → 265
+[pictogramme] Témoin de mise en veille du moteur → 156
+[pictogramme] Témoin de pied sur la pédale de frein Il s'allume lorsqu'un appui sur la pédale de frein est requis → 160.
+[pictogramme] Témoin de parking mains libres → 310
+[pictogramme] Témoin de prévention sortie de voie → 197
+[pictogramme] Témoin de la fonction « Freinage actif d'urgence » → 220
+[pictogramme] Témoin de défaillance ou de non disponibilité du freinage actif d’urgence → 220
+[pictogramme] Témoin d'alerte de non-présence des mains sur le volant → 197";dacia_duster_nu1271;77;;
+fabb1f1b5511;Quels signes indiquent que l'annulation de la manœuvre de stationnement est effective ?;"Suivez les instructions affichées sur l’écran multimédia 4 . Annulation de la manœuvre
+La manoeuvre est annulée dans les cas suivants : – vous prenez le volant ; – le véhicule est immobile depuis trop longtemps ; – le frein de parking est serré ; – la vitesse du véhicule a dépassé 7 km/h ; – les roues du véhicule ont patiné ; – par appui sur le bouton arrêt/démarrage du moteur ; – par l'écran multimédia ; – les consignes données à l’écran du multimédia ne sont pas respectées ; – la ceinture de sécurité conducteur est débouclée ; – la porte conducteur s’ouvre ; – vous avez effectué plus de dix mouvements avant/arrière en manœuvre ; – les capteurs d’aide au parking sont sales ou obstrués. Le témoin
+[pictogramme] s’éteint au tableau de bord accompagné d’un signal so-";"AIDES AU STATIONNEMENT
+– un obstacle sur la trajectoire empêche la fin de la manœuvre ; – le moteur s’arrête ; – une des portes ou le coffre s’ouvre. L’extinction du témoin du le contac-
+teur 2 et du témoin
+[pictogramme] au tableau de bord accompagné d’un signal sonore vous avertit de la suspension de la manœuvre. Le motif de l’interruption s’affiche sur l’écran multimédia 1 . Assurez-vous : – d’avoir lâché le volant ; et – que toutes les portes et le coffre sont fermés ; et – qu’aucun obstacle n’est sur la trajectoire ; et – que le moteur est démarré. Si le témoin du contacteur 2 clignote, celui-ci vous indique que le système est de nouveau disponible pour continuer la manœuvre. Pour reprendre la manœuvre, faites un appui long sur le contacteur 2 .
+Le témoin du contacteur 2 s’allume
+et le témoin
+[pictogramme] s’affiche au tableau de bord. Suivez les instructions affichées à l’écran multimédia 1 .
+Annulation de la manœuvre
+La manœuvre est annulée dans les cas suivants : – la vitesse du véhicule a dépassé 7 km/h ; – par appui sur le contacteur 2 ; – vous avez effectué plus de dix mouvements avant/arrière en manœuvre ; – les capteurs d’aide au parking sont sales ou obstrués ; – les roues du véhicule ont patiné ; – la manœuvre a été suspendue trop longtemps. L’extinction du témoin du contac-
+teur 2 et du témoin
+[pictogramme] au tableau de bord accompagné d’un signal sonore vous avertit de l’annulation de la manœuvre. Le motif de l’annulation s’affiche sur l’écran multimédia 1 .";renault_captur_nu1466;315;;
+2b380ce91c30;Quel défaut indique l'allumement du témoin de défaillance du moteur électrique ?;"TÉMOINS LUMINEUX
+[pictogramme] Témoin de défaillance du moteur électrique Lorsqu’il s’allume, il signale un défaut électrotechnique lié au moteur électrique. Consultez rapidement un Représentant de la marque.
+[pictogramme] Témoin de défaillance de l’avertisseur sonore piéton";"[pictogramme] Témoin de défaillance du moteur électrique Lorsqu’il s’allume, il signale un défaut électrotechnique lié au moteur électrique. Consultez rapidement un Représentant de la marque.
+[pictogramme] Témoin de défaillance de l’avertisseur sonore piéton";renault_clio5_nu1457;139;;
+1a3211a6e63f;Quel type de pistolet doit-on utiliser pour remplir le réservoir de l'essence sur une Dacia Duster 2 essence ?;"Version essence
+L’utilisation d’essence au plomb endommagerait les dispositifs de dépollution et pourrait aboutir à une perte de la garantie.
+Afin d’empêcher un remplissage avec de l’essence plombée, la goulotte de remplissage du réservoir d’essence comporte un étranglement muni d’un système de sécurité qui ne permet d’utiliser qu’un pistolet distribuant de l’essence sans plomb (à la pompe).";"RÉSERVOIR CARBURANT (6/6)
+Station de remplissage avec libre service
+Nous vous conseillons de porter des gants pour manipuler le pistolet de GPL.
+Ouvrez le portillon du réservoir de votre véhicule et dévissez le bouchon 7 de l’embout de remplissage du GPL 8.
+Suivez attentivement les informations expliquant comment effectuer le ravitaillement présentes sur le distributeur de GPL.
+En fonction du type de station, il peut être nécessaire de faire un appui long sur le bouton de la station avant que le remplissage démarre.
+Lorsque la pompe s’arrête ou a des difficultés à fonctionner, c’est que le niveau de remplissage maximum du réservoir (80 %) a été atteint.
+Le remplissage s’arrête dès que vous relâchez le bouton. Débloquez le levier d’arrêt (une petite quantité de gaz peut sortir), enlevez le pistolet et placez-le sur le distributeur.
+Après le remplissage, remettez le bouchon 7 pour éviter toute pénétration d’eau ou de corps étrangers dans le système.
+7 8";dacia_duster_nu1271;116;;
+be6b96d08111;Quelle action faut-il prendre si le témoin jaune B s'allume avec un témoin vert clignotant lentement ?;"Témoin jaune B
+Le témoin allumé indique que le mode essence est actif.
+Si le témoin jaune est allumé alors que le témoin vert clignote lentement et un signal sonore est émis, veuillez vous adresser à votre représentant de la marque pour un contrôle.
+D C B";"TÉMOINS LUMINEUX (2/6)
+Témoin d’incident sur circuit de freinage
+Il s’allume à la mise sous contact ou au démarrage du moteur puis s’éteint après quelques secondes.
+S’il s’allume au freinage, accompagné du témoin [pictogramme] et d’un signal sonore, c’est l’indice d’une baisse de niveau dans les circuits ou d’un incident sur le système de freinage. Arrêtez-vous et faites appel à un Représentant de la marque.
+[pictogramme] Témoin d’arrêt impératif de couleur rouge Il s’allume à la mise sous contact puis s’éteint dès que le moteur tourne. Il s’allume conjointement à d’autres témoins et est accompagné d’un signal sonore. Il vous impose, pour votre sécurité, un arrêt impératif et immédiat compatible avec les conditions de circulation. Arrêtez le moteur et ne le redémarrez pas. Faites appel à un Représentant de la marque.";dacia_sandero2_nu993;85;;
+f2d286e89b7c;Comment rabattre le dossier B ou C de la banquette arrière ?;"BANQUETTE ARRIÈRE : fonctionnalité (1/2)
+Suivant véhicule, l’assise et le dossier peuvent être rabattus pour permettre le transport d’objets encombrants.
+Pour rabattre l’assise
+Basculez l’assise A contre les sièges avant.
+Pour rabattre le dossier B ou C
+– Insérez le pène de la ceinture de
+siège arrière dans le logement 1 ;
+– retirez ou abaissez complètement
+les appuis-tête (reportez-vous au paragraphe « Appuis-tête arrière » en chapitre 3) ;
+– suivant véhicule, appuyez sur le
+bouton 2 ou soulevez la tirette 3;
+– abaissez le dossier.
+Pour des raisons de sécurité, effectuez ces réglages véhicule à l’arrêt.
+Laissez pivoter naturellement et sans forcer la banquette autour de son axe de rotation en amortissant sa descente sur le plancher.
+[pictogramme] A C
+B 1
+Pour repositionner le dossier B ou C
+– Relevez le dossier ;
+– assurez-vous du bon verrouillage du
+dossier.
+Pour repositionner l’assise A
+Pour remonter l’assise, procédez en sens inverse. Assurez-vous du bon maintien de l’assise.
+2 3";"Pour des raisons de sécurité, effectuez ces réglages véhicule à l’arrêt.
+BANQUETTE ARRIÈRE (1/3)
+B 2
+Version cinq places
+Pour rabattre le dossier A ou B – Insérez le pène de la ceinture de
+siège arrière dans le logement 1 ; – retirez ou abaissez complètement
+les appuis-tête (reportez-vous au paragraphe « Appuis-tête arrière » en chapitre 3) ; – abaissez la poignée 2 ; – abaissez le dossier.
+Pour repositionner le dossier A ou B – Relevez le dossier ; – assurez-vous du bon verrouillage du
+dossier.
+Lors de la remise en place du dossier, assurez -vous du bon verrouillage du dossier. Dans le cas d’utilisation de housse de sièges, veillez à ce qu’elles ne gênent pas le verrouillage du dossier. Veillez à bien positionner les ceintures. Repositionnez les appuis-tête.
+Vérifiez le bon positionnement et le bon fonctionnement des ceintures arrière après toute manipulation de la banquette arrière.
+Lors des manœuvres de la banquette arrière, assurez-vous que rien ne vient gêner les ancrages (partie du corps, animal, graviers, chiffon, jouets...).";dacia_sandero2_nu993;152;;
+827fd52263ed;Quel message apparaît si une roue de secours est montée sur le Dacia Sandero 3 ?;"Témoins Messages Interprétations
+[pictogramme] s’allume fixe.
+Gonfler pneus et init.
+Cela indique qu’un sous gonflage ou une crevaison d’un pneumatique a été détecté. Vérifiez et ajustez la pression à froid des quatre pneumatiques et réinitialisez le système.
+[pictogramme] clignote puis s’allume fixe.
+Ajuster pression pneus et init.
+Cela indique une réinitialisation non réussie. Faites une vérification et un réajustement de la pression des pneumatiques avant de relancer la procédure de réinitialisation.
+[pictogramme] clignote puis s’allume fixe accompagné du témoin
+[pictogramme] TPW à contrôler Cela indique un défaut du système. Consultez un Représentant de la marque.
+[pictogramme] clignote puis s’allume fixe.
+TPW indisponible
+Cela indique qu’une roue de secours d’une taille différente aux quatre autres roues est montée sur le véhicule. Le système est indisponible jusqu’à ce qu’elle soit remplacée par une roue de taille identique aux autres roues et que la procédure de réinitialisation soit effectuée.";"PNEUMATIQUES
+Avertissements
+Si la roue de secours a été conservée pendant de nombreuses années, faites vérifier par votre garagiste qu’elle reste appropriée et peut être utilisée sans danger. Véhicule équipé d’une roue de secours différente des quatre autres roues :
+– Ne montez jamais plus d’une roue de secours sur un même véhicule. – La roue crevée étant plus large que la roue de secours, la hauteur de garde au sol du véhicule s’en trouve réduite. – Remplacez au plus tôt la roue de secours par une roue identique à celle d’origine. – Durant l’utilisation, qui doit être temporaire, la vitesse de roulage ne doit pas dépasser la vitesse indiquée sur l’étiquette située sur la roue. – Le montage de cette roue peut modifier le comportement habituel de votre véhicule. Évitez les accélérations ou décélérations brutales et réduisez votre vitesse en virage. – Si vous devez utiliser des chaînes à neige, montez la roue de secours sur l’essieu arrière et vérifiez les pressions de gonflage.";dacia_sandero3_nu1449;185;;
+7396247f6547;Comment remettre l'heure de la montre après une interruption de l'alimentation électrique ?;"Exercez un appui long sur le bouton 3 pour entrer en mode de réglage des heures.
+Lorsque les heures clignotent seules, appuyez brièvement sur le bouton 3 pour les faire défiler.
+Exercez un appui long sur le bouton 3 pour entrer en mode de réglage des minutes.
+Lorsque les minutes clignotent seules, appuyez brièvement sur le bouton 3 pour les faire défiler.
+Validez en exerçant un appui long sur le bouton 3.
+VOLANT DE DIRECTION/HEURE
+Réglage du volant
+Suivant véhicule, la position du volant est réglable en hauteur.
+Tirez le levier 1 et amenez le volant dans la position désirée. Ensuite, poussez le levier pour bloquer le volant.
+Assurez-vous du bon verrouillage du volant.
+Pour des raisons de sécurité effectuez ces réglages véhicule à l’arrêt.
+Réglage de l’heure
+Mise à l’heure de la montre 2
+Sélectionnez l’affichage « Heure » au tableau de bord en appuyant sur le bouton 3.
+En cas de rupture de l’alimentation électrique (batterie débranchée, fil d’alimentation coupé…), il convient de remettre la montre à l’heure.
+Pour votre sécurité, nous vous recommandons de ne pas effectuer de corrections en roulant.";"ORDINATEUR DE BORD
+Indicateur de température extérieure La formation de verglas étant liée à l’exposition climatique, l’hygrométrie locale et la température, l’indication de température extérieure ne peut suffire à elle seule pour détecter le verglas.
+Suivant véhicule, en cas de rupture de l’alimentation électrique (batterie débranchée, fil d’alimentation coupé…), l’horloge se remet à l’heure automatiquement après quelques minutes dès lors que le système est capable de recevoir les informations GPS.";dacia_sandero2_nu993;19;;
+25c7821539c8;Quelle pression de gonflage doit-on utiliser pour réinitialiser le système d'avertissement de perte de pression des pneumatiques ?;"AVERTISSEUR DE PERTE DE PRESSION DES PNEUMATIQUES
+Lorsque le véhicule en est équipé, ce système avertit de la perte de pression d’un ou plusieurs pneumatiques.
+Le système est identifiable par la présence de l’étiquette 1 dans le véhicule.
+Principe de fonctionnement
+Ce système détecte une perte de pression dans un des pneumatiques en mesurant la vitesse des roues pendant la conduite.
+Le témoin
+[pictogramme] 2 s’allume fixe pour alerter le conducteur en cas de pression insuffisante (roue dégonflée, roue crevée...).
+Cette fonction est une aide supplémentaire à la conduite. La fonction n’intervient pas à la place du conducteur. Elle ne peut donc, en aucun cas, remplacer la vigilance, ni la responsabilité du conducteur. Vérifiez la pression des pneumatiques, y compris la roue de secours, une fois par mois.
+Conditions de fonctionnement
+Pour donner un avertissement fiable en cas de perte de pression importante, le système doit être réinitialisé avec une pression de gonflage égale à celles inscrites sur l’étiquette de pressions de gonflage des pneumatiques (valeurs de référence) → 362. La procédure de réinitialisation doit toujours se faire après vérification à froid des pressions de gonflage des quatre pneumatiques. Dans les situations suivantes, le système risque d’intervenir à retardement ou de ne pas fonctionner correctement :";"AVERTISSEUR DE PERTE DE PRESSION DES PNEUMATIQUES
+Conditions de fonctionnement
+Pour donner un avertissement fiable en cas de perte de pression importante, le système doit être réinitialisé avec une pression de gonflage des pneumatiques (valeurs de référence) → 344. La procédure de réinitialisation doit toujours se faire après vérification à froid des pressions de gonflage des quatre pneumatiques. Dans les situations suivantes, le système risque d’intervenir à retardement ou de ne pas fonctionner correctement : – système non réinitialisé après un regonflage ou toute opération sur les roues ; – système mal réinitialisé : pressions de gonflage différentes des pressions recommandées ; – modification importante de la charge ou répartition de la charge sur un côté du véhicule ; – conduite sportive avec forte accélération ; – circulation sur chaussée enneigée ou glissante ; – circulation avec des chaînes à neige ; – montage d’un seul pneumatique neuf ;
+– utilisation de pneumatiques non homologués par le réseau de la marque. La pression des pneumatiques doit être vérifié avant lancement de procédure de réinitialisation. Le système n'émettra pas d'alerte si la pression ne correspond pas à la pression recommandée. La perte soudaine de pression d’un pneumatique (éclatement d’un pneumatique...) peut ne pas être immédiatement détectée par le système. Procédure de réinitialisation de la valeur de référence de la pression des pneumatiques
+Elle doit s’effectuer : – après chaque regonflage ou réajustement de la pression des pneumatiques ; – après un changement de roue ; – après une permutation de roue. Les pressions de gonflage doivent correspondre à l’usage courant du véhicule (à vide, en charge, conduite sur autoroute...).";renault_megane_etech_nu1402;194;;
+573de229f582;Quelles sont les raisons possibles pour lesquelles la carte mains libres ne fonctionne pas ?;"DÉMARRAGE, ARRÊT DU MOTEUR : véhicule avec carte (3/6)
+Anomalies de fonctionnement
+Dans certains cas, la carte « mains libres » peut ne pas fonctionner :
+– usure de la pile de la carte, batterie
+déchargée...
+– proximité avec un appareil fonction-
+nant sur la même fréquence (écran, téléphone portable, jeux vidéo…) ;
+– véhicule situé dans une zone à forts
+rayonnements électromagnétiques.
+Le message « Placer carte sur symbole + START » apparaît au tableau de bord.
+4 2
+Appuyez sur la pédale de frein ou d’embrayage, puis placez la carte 3 sur le symbole 4. Appuyez sur le bouton 2 pour démarrer le véhicule. Le message s’éteint.
+Ne coupez jamais le contact avant l’arrêt complet du véhicule, l’arrêt du moteur entraîne la suppression des assistances : freins, direction… et des dispositifs de sécurité passive tels que airbags, prétensionneurs.
+Ne stationnez pas et ne faites pas tourner le moteur dans des endroits où des substances ou des matériaux combustibles tels que herbe ou feuilles peuvent venir en contact avec un système d’échappement chaud.";"ANOMALIES DE FONCTIONNEMENT
+Vous actionnez le démarreur CAUSES POSSIBLES QUE FAIRE
+La carte « mains libres » ne fonctionne pas.
+Placez la carte dans le logement prévu à cet effet en console centrale. → 142 ou → 144.
+Véhicule à l’arrêt, moteur froid, le ralenti moteur est élevé.
+Version essence, ceci n’est pas obligatoirement une anomalie. Cela peut provenir de la montée en température du moteur.
+Le ralenti moteur doit diminuer au bout d’une minute environ. Si ce n’est pas le cas, cela peut provenir d’une autre cause. Faites appel à un Représentant de la marque.
+Le moteur refuse de s’arrêter. Carte non détectée. Placez la carte dans le logement prévu à cet effet en console centrale. Faites un appui long sur le bouton de démarrage.
+Problème électronique. Appuyez 3 fois rapidement ou faites un appui long sur le bouton de démarrage.
+La colonne de direction reste verrouillée.
+Volant bloqué. Manœuvrez le volant tout en appuyant sur le bouton de démarrage du moteur ou, suivant véhicule, tout en manœuvrant la clé → 142.
+Circuit électrique défectueux. Consultez un Représentant de la marque.";dacia_duster_nu1271;133;;
+971a9e6baf4e;Quelle position du levier doit-on choisir pour conduire en mode automatique ?;"COMMANDE DE VITESSES
+Pied sur la pédale de frein (le témoin 3 sur l’afficheur s’éteint), quittez la position P. L’engagement du levier en position D ou R ne doit se faire qu’à l’arrêt, pied sur le frein et pédale d’accélérateur relevée. Conduite en mode automatique Engagez le levier 1 en position D. Dans la majorité des conditions de circulation rencontrées, vous n’aurez plus à toucher à votre levier : les vitesses passeront toutes seules, au bon moment, au régime convenable du moteur car « l’automatisme » tient compte de la charge du véhicule, du profil de la route et du style de conduite choisi.";"Conduite en mode automatique
+Engagez le levier en position D.
+Dans la majorité des conditions de circulation rencontrées, vous n’aurez plus à toucher à votre levier : les vitesses passeront toutes seules, au bon moment, au régime convenable du moteur car « l’automatisme » tient compte de la charge de la voiture, du profil de la route et du style de conduite choisi.";dacia_sandero3_nu1449;155;;
+abcc6c00e47f;Quelle est la raison normale de l'apparition d'eau sous le véhicule après l'utilisation prolongée de l'air conditionné ?;"Entretien
+Consultez le document d’entretien de votre véhicule pour connaître les périodicités de contrôle. Anomalies de fonctionnement
+D’une manière générale, en cas d’anomalie de fonctionnement, consultez un Représentant de la marque. – Baisse d’efficacité au niveau du dégivrage, du désembuage ou de l’air conditionné. Cela peut provenir de l’encrassement de la cartouche du filtre habitacle. – Non-production d’air froid. Vérifiez le bon positionnement des commandes et le bon état des fusibles. Sinon arrêtez le système. Présence d’eau sous le véhicule
+Après utilisation prolongée de l’air conditionné, il est normal de constater une présence d’eau provenant de la condensation sous le véhicule.";"Présence d’eau sous le véhicule
+Après utilisation prolongée de l’air conditionné, il est normal de constater une présence d’eau provenant de la condensation sous le véhicule. Fluide frigorigène";dacia_sandero3_nu1449;259;;
+831d1987bd9e;Quels produits dois-je éviter pour nettoyer les projecteurs ?;Vérifiez la fixation des équipements extérieurs, projecteurs additionnels, rétroviseurs et prenez soin de fixer avec un adhésif les balais d’essuie-vitres. Déposez le fouet d’antenne radio si le véhicule en possède un. Pensez à retirer l’adhésif et remettre l’antenne une fois le lavage terminé. Nettoyage des projecteurs, des capteurs, des caméras... Utilisez un chiffon doux ou du coton. Si cela est insuffisant, imbibez-le légèrement d’eau savonneuse puis rincez toujours avec un chiffon doux ou coton. Terminez en essuyant délicatement avec un chiffon sec doux. L’emploi de produits à base d’alcool ou d’ustensiles (ex : grattoir...) est à proscrire.;"Nettoyage des projecteurs, des capteurs, des caméras...
+Utilisez un chiffon doux ou du coton. Si cela est insuffisant, imbibez-le légèrement d’eau savonneuse puis rincez toujours avec un chiffon doux ou coton. Terminez en essuyant délicatement avec un chiffon sec doux.
+L’emploi de produits à base d’alcool ou d’ustensiles (ex : grattoir...) est à proscrire.
+Nettoyage des autocollants, films décoratifs...
+Ce qu’il faut faire
+Utilisez un chiffon doux ou du coton.
+Imbibez-le légèrement d’eau savonneuse, puis rincez toujours avec un chiffon doux ou coton.
+Terminez en essuyant délicatement avec un chiffon sec doux.
+Ce qu’il ne faut pas faire
+Employer des produits à base d’alcool.
+Utiliser des ustensiles (ex. : grattoir...).
+Frotter de manière intensive.
+Laver la zone avec un appareil de nettoyage haute pression.";dacia_sandero3_nu1449;296;;
+7b6ed9d9f6c5;Quelles conditions peuvent entraîner un redémarrage automatique du moteur avec la fonction STOP AND START activée ?;"FONCTION STOP AND START (4/4)
+Particularité de redémarrage automatique du moteur Sous certaines conditions, le moteur peut redémarrer sans intervention pour garantir votre sécurité et votre confort. Cela peut se produire notamment lorsque : – La température extérieure est trop
+basse ou trop élevée ; – la fonction « voir clair » est activée
+(reportez-vous au paragraphe « climatisation automatique » en chapitre 3) ; – la batterie n’est pas suffisamment
+chargée ; – la vitesse du véhicule est supérieure
+à 5 km/h (en descente...) ; – appuis répétés sur la pédale de frein
+ou besoin du système de freinage ; – ...
+Désactivation, activation de la fonction
+Appuyez sur le contacteur 1 pour désactiver la fonction. Le témoin au- dessus du contacteur 1 s’allume.
+Un nouvel appui réactive le système. Le témoin au-dessus du contacteur 1 s’éteint.
+Le système se réactive automatiquement à chaque démarrage volontaire du véhicule (reportez-vous au paragraphe « Démarrage, arrêt du moteur en chapitre 2 »).";"Particularité de redémarrage automatique du moteur Sous certaines conditions, le moteur peut redémarrer sans intervention pour garantir votre sécurité et votre confort. Cela peut se produire notamment lorsque : – la température extérieure est trop basse ou trop élevée ; – la fonction « voir clair » est activée → 254 ; – la batterie n’est pas suffisamment chargée ; – la vitesse du véhicule est supérieure à 5 km/h (en descente...) ;
+– appuis répétés sur la pédale de frein ou besoin du système de freinage ; – ...
+Avant de quitter le véhicule, le moteur doit être impérativement arrêté et non mis en veille → 142, → 144.
+Désactivation, activation de la fonction
+Appuyez sur le contacteur 1 pour désactiver la fonction. Le message « Stop & Start désactivé » apparaît au";dacia_duster_nu1271;140;;
+6bc589c40c4a;Quelle action doit-on prendre si le témoin d’arrêt impératif s’allume au freinage ?;"TÉMOINS LUMINEUX (2/6)
+Témoin d’incident sur circuit de freinage
+Il s’allume à la mise sous contact ou au démarrage du moteur puis s’éteint après quelques secondes.
+S’il s’allume au freinage, accompagné du témoin [pictogramme] et d’un signal sonore, c’est l’indice d’une baisse de niveau dans les circuits ou d’un incident sur le système de freinage. Arrêtez-vous et faites appel à un Représentant de la marque.
+[pictogramme] Témoin d’arrêt impératif de couleur rouge Il s’allume à la mise sous contact puis s’éteint dès que le moteur tourne. Il s’allume conjointement à d’autres témoins et est accompagné d’un signal sonore. Il vous impose, pour votre sécurité, un arrêt impératif et immédiat compatible avec les conditions de circulation. Arrêtez le moteur et ne le redémarrez pas. Faites appel à un Représentant de la marque.";"[pictogramme] Témoin d’arrêt impératif Il s’allume à la mise sous contact ou au démarrage du moteur puis s’éteint dès que le moteur tourne. Il s’allume conjointement à d’autres témoins et/ou messages, et est accompagné d’un signal sonore. Il vous impose, pour votre sécurité, un arrêt impératif et immédiat compatible avec les conditions de circulation. Arrêtez le moteur et ne le redémarrez pas. Faites appel à un Représentant de la marque.
+[pictogramme] Témoin d’incident sur circuit de freinage Il s’allume à la mise sous contact ou au démarrage du moteur puis s’éteint après quelques secondes. S’il s’allume au freinage, accompa-
+gné du témoin
+[pictogramme] et d’un signal
+sonore, c’est l’indice d’une baisse de niveau dans les circuits ou d’un incident sur le système de freinage. Arrêtez-vous et faites appel à un Représentant de la marque.
+[pictogramme] Témoin de charge de batterie Il s’allume à la mise sous contact ou au démarrage du moteur puis s’éteint après quelques secondes. S’il s’allume sur route accompagné
+du témoin
+[pictogramme] et d’un signal sonore, cela indique une surcharge ou une décharge du circuit électrique. Arrêtez-vous et faites appel à un Représentant de la marque.";dacia_duster_nu1271;77;;
+5ae71bd051c5;Quelle procédure doit-on suivre après un regonflage des pneumatiques ?;"AVERTISSEUR DE PERTE DE PRESSION DES PNEUMATIQUES
+– système non réinitialisé après un regonflage ou toute opération sur les roues ; – système mal réinitialisé : pressions de gonflage différentes des pressions recommandées ; – modification importante de la charge ou répartition de la charge sur un côté du véhicule ; – conduite sportive avec forte accélération ; – circulation sur chaussée enneigée ou glissante ; – circulation avec des chaînes à neige ; – montage d’un seul pneumatique neuf ; – utilisation de pneumatiques non homologués par le Réseau de la marque.
+La pression des pneumatiques doit être vérifiée avant le lancement de la procédure de réinitialisation. Le système n'émettra pas d'alerte si la pression ne correspond pas à la pression recommandée.
+La perte soudaine de pression d’un pneumatique (éclatement d’un pneumatique...) peut ne pas être immédiatement détectée par le système.
+Procédure de réinitialisation des valeurs de référence de la pression des pneumatiques
+Elle doit s’effectuer : – après chaque regonflage ou réajustement de la pression des pneumatiques ; – après un changement de roue ; – après une permutation de roue (cette pratique étant toutefois déconseillée). Les pressions de gonflage doivent correspondre à l’usage courant du véhicule (à vide, en charge, conduite sur autoroute...). Respectez les pressions de gonflage (y compris la roue de secours). Vérifiez-les au moins une fois par mois et avant chaque grand voyage (reportez-vous à l'étiquette collée sur le chant de porte conducteur → 360).
+Procédure de réinitialisation depuis l’écran multimédia 3
+La procédure de réinitialisation doit être réalisée véhicule à l’arrêt et contact mis. Pour plus d’informations, reportezvous à la notice multimédia.
+Réajustement de la pression des pneumatiques";"AVERTISSEUR DE PERTE DE PRESSION DES PNEUMATIQUES
+tante, le système doit être réinitialisé avec une pression de gonflage égale à celles inscrites sur l’étiquette de pressions de gonflage des pneumatiques (valeurs de référence) → 299. La procédure de réinitialisation doit toujours se faire après vérification à froid des pressions de gonflage des quatre pneumatiques. Dans les situations suivantes, le système risque d’intervenir à retardement ou de ne pas fonctionner correctement : – système non réinitialisé après un regonflage ou toute opération sur les roues ; – système mal réinitialisé : pressions de gonflage différentes des pressions recommandées ; – modification importante de la charge ou répartition de la charge sur un côté du véhicule ; – conduite sportive avec forte accélération ; – circulation sur chaussée enneigée ou glissante ; – circulation avec des chaînes à neige ; – montage d’un seul pneumatique neuf ; – utilisation de pneumatiques non homologués par le Réseau de la marque. La pression des pneumatiques doit être vérifiée avant le lancement de procédure de réinitialisation. Le système n’émettra pas d’alerte si la pression ne correspond pas à la pression recommandée. La perte soudaine de pression d’un pneumatique (éclatement d’un pneumatique...) peut ne pas être immédiatement détectée par le système. Procédure de réinitialisation des valeurs de référence de la pression des pneumatiques
+Elle doit s’effectuer : – après chaque regonflage ou réajustement de la pression des pneumatiques ; – après un changement de roue ; – après une permutation de roue (cette pratique étant toute fois déconseillée). Les pressions de gonflage doivent correspondre à l’usage courant du véhi-
+cule (à vide, en charge, conduite sur autoroute...).";renault_megane_etech_nu1402;195;;

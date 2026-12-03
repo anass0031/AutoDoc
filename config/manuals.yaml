@@ -1,0 +1,130 @@
+# AutoDoc — authorized corpus (official Dacia and Renault sources, French).
+# 10 manuals: 5 Dacia (1 724 pages, Cahier des charges §3.1) + 5 Renault (2 256 pages).
+# Usage: academic, non-commercial. Each source is cited.
+#
+# access_permissions: groups allowed to read the manual.
+#   vp = véhicules particuliers, vu = véhicules utilitaires.
+#   chef_atelier users hold both groups (see config/users.example.yaml).
+# vehicle_tags: lowercase names used to restrict retrieval to a vehicle (EF-07).
+
+manuals:
+  - file: dacia_sandero3_nu1449-9.pdf
+    document_id: dacia_sandero3_nu1449
+    document_name: "Notice d'utilisation Dacia Sandero / Sandero Stepway (NU 1449-9)"
+    vehicle_brand: Dacia
+    vehicle_model: Sandero 3
+    vehicle_tags: [sandero, sandero 3, sandero stepway, stepway]
+    vehicle_year: 2024
+    document_version: "1449-9"
+    equipment_type: particulier
+    access_permissions: [vp]
+    source_url: https://www.user-manual.dacia.com/sites/dacia/files/GUI_NU_DAC_BJI_1449_9_0_LHD-RHD_PRNT-fr-FR.pdf
+
+  - file: dacia_sandero_logan_jogger_nu1386-8.pdf
+    document_id: dacia_sandero_logan_jogger_nu1386
+    document_name: "Notice d'utilisation Dacia Sandero / Sandero Stepway / Logan / Jogger (NU 1386-8)"
+    vehicle_brand: Dacia
+    vehicle_model: Jogger
+    vehicle_tags: [jogger, sandero, sandero 3, sandero stepway, stepway, logan, logan 3]
+    vehicle_year: 2023
+    document_version: "1386-8"
+    equipment_type: particulier
+    access_permissions: [vp]
+    source_url: https://cdn.group.renault.com/dac/be/aftersales/user-guides/2024/notice-sandero-jogger-fr.pdf
+
+  - file: dacia_sandero2_nu993-8.pdf
+    document_id: dacia_sandero2_nu993
+    document_name: "Notice d'utilisation Dacia Sandero / Logan / Logan MCV (NU 993-8)"
+    vehicle_brand: Dacia
+    vehicle_model: Sandero 2
+    vehicle_tags: [sandero, sandero 2, logan, logan 2, logan mcv, mcv]
+    vehicle_year: 2016
+    document_version: "993-8"
+    equipment_type: particulier
+    access_permissions: [vp]
+    source_url: https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf
+
+  - file: dacia_duster_nu1271-11.pdf
+    document_id: dacia_duster_nu1271
+    document_name: "Notice d'utilisation Dacia Duster (NU 1271-11)"
+    vehicle_brand: Dacia
+    vehicle_model: Duster 2
+    vehicle_tags: [duster, duster 2]
+    vehicle_year: 2023
+    document_version: "1271-11"
+    equipment_type: particulier
+    access_permissions: [vp]
+    source_url: https://cdn.group.renault.com/dac/be/aftersales/user-guides/2022/Notice-Duster-FR-2022.pdf.asset.pdf/9e4d8613af.pdf
+
+  - file: dacia_dokker_nu984-18.pdf
+    document_id: dacia_dokker_nu984
+    document_name: "Notice d'utilisation Dacia Dokker (NU 984-18)"
+    vehicle_brand: Dacia
+    vehicle_model: Dokker
+    vehicle_tags: [dokker, dokker van]
+    vehicle_year: 2020
+    document_version: "984-18"
+    equipment_type: utilitaire
+    access_permissions: [vu]
+    source_url: https://www.user-manual.dacia.com/sites/dacia/files/Dokker_-_984-18_FRA.pdf
+
+  # --- Renault (official French PDFs from user-manual.renault.com, latest editions) ---
+  - file: renault_clio5_nu1457-6.pdf
+    document_id: renault_clio5_nu1457
+    document_name: "Notice d'utilisation Renault Clio (NU 1457-6)"
+    vehicle_brand: Renault
+    vehicle_model: Clio 5
+    vehicle_tags: [clio, clio 5, clio v]
+    vehicle_year: 2026
+    document_version: "1457-6"
+    equipment_type: particulier
+    access_permissions: [vp]
+    source_url: https://www.user-manual.renault.com/sites/renault/files/GUI_NU_REN_BJAPH2_1457_6_0_LHD-RHD_PRNT-fr-FR.pdf
+
+  - file: renault_captur_nu1466-5.pdf
+    document_id: renault_captur_nu1466
+    document_name: "Notice d'utilisation Renault Captur (NU 1466-5)"
+    vehicle_brand: Renault
+    vehicle_model: Captur 2
+    vehicle_tags: [captur, captur 2]
+    vehicle_year: 2026
+    document_version: "1466-5"
+    equipment_type: particulier
+    access_permissions: [vp]
+    source_url: https://www.user-manual.renault.com/sites/renault/files/GUI_NU_REN_HJBPH2_1466_5_0_LHD-RHD_PRNT-fr-FR.pdf
+
+  - file: renault_megane_etech_nu1402-8.pdf
+    document_id: renault_megane_etech_nu1402
+    document_name: "Notice d'utilisation Renault Mégane E-Tech electric (NU 1402-8)"
+    vehicle_brand: Renault
+    vehicle_model: Megane E-Tech
+    vehicle_tags: [megane, mégane, megane e-tech, mégane e-tech, megane electrique]
+    vehicle_year: 2025
+    document_version: "1402-8"
+    equipment_type: particulier
+    access_permissions: [vp]
+    source_url: https://www.user-manual.renault.com/sites/renault/files/GUI_NU_REN_BCB_1402_8_0_LHD-RHD_PRNT-fr-FR.pdf
+
+  - file: renault_kangoo_nu1398-10.pdf
+    document_id: renault_kangoo_nu1398
+    document_name: "Notice d'utilisation Renault Kangoo (NU 1398-10)"
+    vehicle_brand: Renault
+    vehicle_model: Kangoo 3
+    vehicle_tags: [kangoo, kangoo 3, kangoo van]
+    vehicle_year: 2026
+    document_version: "1398-10"
+    equipment_type: utilitaire
+    access_permissions: [vu]
+    source_url: https://www.user-manual.renault.com/sites/renault/files/GUI_NU_REN_XFKICE_1398_10_0_LHD-RHD_PRNT-fr-FR.pdf
+
+  - file: renault_trafic_nu1374-12.pdf
+    document_id: renault_trafic_nu1374
+    document_name: "Notice d'utilisation Renault Trafic (NU 1374-12)"
+    vehicle_brand: Renault
+    vehicle_model: Trafic 3
+    vehicle_tags: [trafic, trafic 3]
+    vehicle_year: 2026
+    document_version: "1374-12"
+    equipment_type: utilitaire
+    access_permissions: [vu]
+    source_url: https://www.user-manual.renault.com/sites/renault/files/GUI_NU_REN_X82PH2_1374_12_0_LHD-RHD_PRNT-fr-FR.pdf

@@ -1,0 +1,46 @@
+# Secrets
+.env
+config/users.yaml
+config/demo_tokens.local.txt
+
+# Runtime data (index, registry, uploads, logs)
+data/qdrant/
+data/uploads/
+data/*.sqlite3*
+data/*.log
+
+# Manuals are downloaded from the official sources (see config/manuals.yaml)
+data/manuals/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# V3/V4 runtime data and secrets
+config/mcp_secret.local
+data/*.sqlite3*
+data/agent*
+data/figures/
+data/reranker/candidates/
+mlruns/
+models/reranker/finetuned/runs/
+mlflow.db
+mlartifacts/
+mlruns/
+
+# React frontend
+frontend/node_modules/
+frontend/dist/
+
+# Fine-tuned reranker weights (449 MB, over GitHub 100 MB limit): kept locally, not in git
+models/reranker/finetuned/

@@ -1,0 +1,60 @@
+{
+  "version": "dataset_v1",
+  "created": "2026-12-01T18:49:16+00:00",
+  "counts": {
+    "train": 521,
+    "validation": 185,
+    "test": 197
+  },
+  "total": 903,
+  "target_range": [
+    800,
+    1500
+  ],
+  "splits": {
+    "train": [
+      "dacia_sandero3_nu1449",
+      "dacia_sandero2_nu993",
+      "dacia_duster_nu1271",
+      "renault_clio5_nu1457",
+      "renault_captur_nu1466",
+      "renault_megane_etech_nu1402"
+    ],
+    "validation": [
+      "dacia_sandero_logan_jogger_nu1386",
+      "renault_trafic_nu1374"
+    ],
+    "test": [
+      "dacia_dokker_nu984",
+      "renault_kangoo_nu1398"
+    ]
+  },
+  "sha256": {
+    "train": "17af581df45f6a9136b1c5d22261eb517acbb1527b18a9f291c2fbfb56bb1c3b",
+    "validation": "1d696fa291c9ab9cc54a3b1249ffedd84c850918bf1cc4fb01f2664f31b4eabb",
+    "test": "3abf812608175024ed8fccb5f8bd68521a9e131e3ac4b5690ae0233edf96cce6"
+  },
+  "funnel": {
+    "generated": 1500,
+    "rejected_retrieval_not_in_top20": 138,
+    "rejected_form_mentions_source": 69,
+    "rejected_form_copies_passage": 70,
+    "rejected_unusable": 232,
+    "rejected_form_length": 9,
+    "rejected_exact_duplicate": 0,
+    "rejected_conflicting_labels": 61,
+    "rejected_near_duplicate": 18,
+    "kept": 903
+  },
+  "generator_model": "qwen2.5:7b",
+  "question_prompt": "question_gen_v1",
+  "embedding_model": "BAAI/bge-m3",
+  "checks": [
+    "form",
+    "bge_top20",
+    "hard_negative",
+    "dedup",
+    "conflicts"
+  ],
+  "manual_verification": "pending (see review CSVs)"
+}

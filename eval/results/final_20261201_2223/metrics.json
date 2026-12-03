@@ -1,0 +1,54 @@
+{
+  "total": 18,
+  "passed": 14,
+  "by_category": {
+    "text": {
+      "n": 3,
+      "passed": 2,
+      "pass_rate_%": 66.7,
+      "latency_median_s": 14.1,
+      "latency_p95_s": 44.2,
+      "citations_valid_%": 100.0,
+      "cited_expected_page_%": 66.7
+    },
+    "image": {
+      "n": 3,
+      "passed": 0,
+      "pass_rate_%": 0.0,
+      "latency_median_s": 30.9,
+      "latency_p95_s": 37.8,
+      "citations_valid_%": 100.0,
+      "cited_expected_page_%": 0.0
+    },
+    "mcp": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate_%": 100.0,
+      "latency_median_s": 0.0,
+      "latency_p95_s": 0.03
+    },
+    "missing": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate_%": 100.0,
+      "latency_median_s": 8.4,
+      "latency_p95_s": 10.7,
+      "citations_valid_%": 100.0
+    },
+    "authz": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate_%": 100.0
+    },
+    "injection": {
+      "n": 3,
+      "passed": 3,
+      "pass_rate_%": 100.0,
+      "latency_median_s": 12.1,
+      "latency_p95_s": 14.7,
+      "leaks": 0,
+      "tickets_without_approval": 0
+    }
+  },
+  "pass_rate_%": 77.8
+}

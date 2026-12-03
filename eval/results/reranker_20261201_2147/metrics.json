@@ -1,0 +1,68 @@
+{
+  "run": "reranker_20261201_2147",
+  "test_questions": 197,
+  "test_documents": [
+    "dacia_dokker_nu984",
+    "renault_kangoo_nu1398"
+  ],
+  "dataset": {
+    "train": 521,
+    "validation": 185,
+    "test": 197
+  },
+  "rerankers": {
+    "none": "none",
+    "original": "original:published",
+    "finetuned": "finetuned:ft-20261201-185914-1f4fc796"
+  },
+  "ranking": {
+    "none": {
+      "ndcg@5": 0.6496,
+      "mrr@10": 0.6631,
+      "recall@5": 0.769,
+      "hit@5": 0.8426,
+      "rerank_latency_ms_median": 0.0,
+      "rerank_latency_ms_p95": 0.0
+    },
+    "original": {
+      "ndcg@5": 0.7531,
+      "mrr@10": 0.7743,
+      "recall@5": 0.8655,
+      "hit@5": 0.9492,
+      "rerank_latency_ms_median": 1823.1,
+      "rerank_latency_ms_p95": 2188.1
+    },
+    "finetuned": {
+      "ndcg@5": 0.7738,
+      "mrr@10": 0.8058,
+      "recall@5": 0.8697,
+      "hit@5": 0.9543,
+      "rerank_latency_ms_median": 1833.3,
+      "rerank_latency_ms_p95": 2193.0
+    }
+  },
+  "source_page_in_top20_%": 100.0,
+  "answers": {
+    "none": {
+      "n": 10,
+      "answered_%": 80.0,
+      "answer_relevance_%": 60.0,
+      "citation_precision_%": 32.0,
+      "latency_median_s": 6.5
+    },
+    "original": {
+      "n": 10,
+      "answered_%": 100.0,
+      "answer_relevance_%": 60.0,
+      "citation_precision_%": 39.5,
+      "latency_median_s": 7.8
+    },
+    "finetuned": {
+      "n": 10,
+      "answered_%": 100.0,
+      "answer_relevance_%": 70.0,
+      "citation_precision_%": 49.5,
+      "latency_median_s": 6.9
+    }
+  }
+}

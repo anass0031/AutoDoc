@@ -1,0 +1,24 @@
+[project]
+name = "autodoc"
+version = "1.0.0"
+description = "AutoDoc — assistant documentaire multimodal et agentique pour l'atelier Dacia / Renault (V1 : RAG textuel)"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+autodoc = "autodoc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["autodoc*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not integration' -p no:cacheprovider"
+markers = [
+    "slow: loads the real BGE-M3 model (~2 GB, CPU)",
+    "integration: needs the real index (cli ingest) and a running Ollama model",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::FutureWarning",
+]

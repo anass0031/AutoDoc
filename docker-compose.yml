@@ -1,0 +1,134 @@
+# AutoDoc — full deployment (promptV4 §9).
+#
+#   cp .env.example .env    # then set the secrets (see "Secrets" below)
+#   docker compose up -d --build          # web app: http://localhost:8080
+#   docker compose exec api python -m autodoc.cli ingest && docker compose exec api python -m autodoc.cli ingest-figures
+#   docker compose down        # stop (volumes are kept)   |   docker compose down -v   # also delete data
+#
+# Ollama (VLM + LLM) runs on the HOST to use its GPU; containers reach it at host.docker.internal.
+# Secrets come from .env (git-ignored): AUTODOC_MCP_SECRET, AUTODOC_BOT_SECRET, TELEGRAM_BOT_TOKEN,
+# POSTGRES_PASSWORD, MINIO_ROOT_USER, MINIO_ROOT_PASSWORD.
+
+x-autodoc-env: &autodoc-env
+  AUTODOC_QDRANT_URL: http://qdrant:6333
+  AUTODOC_OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+  AUTODOC_MAINTENANCE_DB_URL: postgresql+psycopg2://autodoc:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@postgres:5432/autodoc
+  AUTODOC_MCP_URL: http://mcp:8765/mcp
+  AUTODOC_MCP_SECRET: ${AUTODOC_MCP_SECRET:?set AUTODOC_MCP_SECRET}
+  AUTODOC_BOT_SECRET: ${AUTODOC_BOT_SECRET:?set AUTODOC_BOT_SECRET}
+  AUTODOC_OBJECT_STORE: minio
+  AUTODOC_MINIO_ENDPOINT: minio:9000
+  AUTODOC_MINIO_ACCESS_KEY: ${MINIO_ROOT_USER:?set MINIO_ROOT_USER}
+  AUTODOC_MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD:?set MINIO_ROOT_PASSWORD}
+  AUTODOC_RERANKER: ${AUTODOC_RERANKER:-finetuned}
+  MLFLOW_TRACKING_URI: http://mlflow:5000
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.15.4
+    volumes: [qdrant_data:/qdrant/storage]
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 10s
+      retries: 10
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: autodoc
+      POSTGRES_USER: autodoc
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U autodoc -d autodoc"]
+      interval: 10s
+      retries: 10
+    restart: unless-stopped
+
+  minio:
+    # MinIO no longer publishes free images (minio/minio and quay.io/minio are gone);
+    # bitnamilegacy carries the same release (RELEASE.2025-04-22). Console on :9001 by default.
+    image: bitnamilegacy/minio:2025.4.22
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?set MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?set MINIO_ROOT_PASSWORD}
+    volumes: [minio_data:/bitnami/minio/data]
+    ports: ["9001:9001"]          # admin console
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 10s
+      retries: 10
+    restart: unless-stopped
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v3.1.1
+    command: mlflow server --host 0.0.0.0 --port 5000 --backend-store-uri sqlite:////mlflow/mlflow.db --default-artifact-root /mlflow/artifacts
+    volumes: [mlflow_data:/mlflow]
+    ports: ["5000:5000"]
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:5000/health')\""]
+      interval: 15s
+      retries: 10
+    restart: unless-stopped
+
+  mcp:
+    build: .
+    command: python -m autodoc.mcp_server --host 0.0.0.0 --port 8765
+    environment: *autodoc-env
+    depends_on:
+      postgres: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import socket; socket.create_connection(('localhost', 8765), 2)\""]
+      interval: 10s
+      retries: 10
+    restart: unless-stopped
+
+  api:
+    build: .
+    command: uvicorn autodoc.api.main:app --host 0.0.0.0 --port 8000
+    environment: *autodoc-env
+    volumes:
+      - app_data:/app/data                 # manuals, registry, agent checkpoints
+      - ./config/users.yaml:/app/config/users.yaml:ro
+      - ./models:/app/models:ro            # fine-tuned reranker
+      - hf_cache:/models/huggingface
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["8000:8000"]
+    depends_on:
+      qdrant: {condition: service_healthy}
+      minio: {condition: service_healthy}
+      mcp: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      start_period: 120s
+      retries: 10
+    restart: unless-stopped
+
+  frontend:                          # React web app (nginx), proxies /api to the API service
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on:
+      api: {condition: service_healthy}
+    restart: unless-stopped
+
+  bot:
+    build: .
+    command: python -m autodoc.bot.telegram_bot
+    environment:
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      AUTODOC_BOT_SECRET: ${AUTODOC_BOT_SECRET:?set AUTODOC_BOT_SECRET}
+      AUTODOC_API_URL: http://api:8000
+    depends_on:
+      api: {condition: service_healthy}
+    profiles: ["telegram"]       # started with: docker compose --profile telegram up -d
+    restart: unless-stopped
+
+volumes:
+  qdrant_data:
+  postgres_data:
+  minio_data:
+  mlflow_data:
+  app_data:
+  hf_cache:

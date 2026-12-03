@@ -1,0 +1,36 @@
+# V2.1 — reranker adaptation experiment (promptV3). Versioned with the code.
+
+# Document-level split: no manual appears in two sets (no leakage). Cahier §9: train Sandero 3,
+# Sandero 2, Duster; validation Jogger; test Dokker. Renault manuals (added in V2) are distributed
+# the same way, the test set keeps one unseen utility-vehicle manual per brand.
+splits:
+  train: [dacia_sandero3_nu1449, dacia_sandero2_nu993, dacia_duster_nu1271,
+          renault_clio5_nu1457, renault_captur_nu1466, renault_megane_etech_nu1402]
+  validation: [dacia_sandero_logan_jogger_nu1386, renault_trafic_nu1374]
+  test: [dacia_dokker_nu984, renault_kangoo_nu1398]
+
+dataset:
+  target_per_document: 150          # generation target; the kept count is what passes verification
+  min_passage_chars: 250
+  skip_sections: ["INDEX ALPHABÉTIQUE", "SOMMAIRE", "TABLE DES MATIÈRES"]
+  generator_model: qwen2.5:7b       # question writer (Ollama)
+  question_prompt: question_gen_v1
+  retrieval_check_top_k: 20         # BGE-M3 must find the source page in its top 20 (Cahier §9)
+  near_duplicate_cosine: 0.95
+  manual_sample_per_split: 30       # Cahier §9: 30 triplets per set checked by hand
+  seed: 20261201
+
+training:
+  base_model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+  max_length: 384
+  epochs: 3
+  batch_size: 16
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  seed: 42
+  device: auto                      # auto | cpu | cuda
+
+evaluation:
+  candidates_top_k: 20              # BGE-M3 candidates reranked
+  answer_subset: 20                 # test questions also answered end-to-end per configuration
