@@ -1,4 +1,4 @@
-# AutoDoc — V4 (final): multimodal, agentic, MCP, human approval, Web + Telegram, Docker
+# AutoDoc : multimodal, agentic, MCP, human approval, Web + Telegram, Docker
 
 AutoDoc assists Dacia / Renault workshop mechanics. A mechanic asks a question — possibly with a photo of a
 lit warning light — from the **web app** or **Telegram**. AutoDoc analyses the photo (Qwen2.5-VL), finds the
@@ -6,8 +6,6 @@ answer in the official manuals (multimodal RAG + reranker), consults the vehicle
 repair orders** through an **MCP** server, and can prepare a **repair-order draft** that is created **only after
 explicit approval by a workshop manager**, bound to the exact content.
 
-This folder implements `promptV4.md` (roadmap steps 3 and 4) on top of V3 (= V2 + V2.1 reranker).
-Previous versions: `..\V1`, `..\V2`, `..\V3`. Project documents are at the repository root.
 
 | Docs | |
 |---|---|
@@ -30,7 +28,7 @@ Previous versions: `..\V1`, `..\V2`, `..\V3`. Project documents are at the repos
  Object store: MinIO (figures) · MLflow: reranker experiments · Docker Compose: everything except Ollama (host GPU)
 ```
 
-## Agent workflow (promptV4 §1)
+## Agent workflow
 
 `receive → authorize → analyze (VLM) → history (MCP) → open tickets (MCP) → retrieve (text + images, RRF, rerank;
 restricted to the vehicle of the registration) → generate → verify evidence (2nd model call, EF-17) → draft ticket → ⏸ human approval → create ticket (MCP)`
@@ -38,7 +36,7 @@ restricted to the vehicle of the registration) → generate → verify evidence 
 Typed state, conditional routing, per-node error handling, limits (≤ 6 model calls, ≤ 3 MCP calls, time budget,
 recursion limit), SQLite checkpointing (a pending approval survives a restart). Details: [AGENT_WORKFLOW.md](docs/AGENT_WORKFLOW.md).
 
-## Human approval (promptV4 §4)
+## Human approval 
 
 1. the agent prepares a draft (exact title + description, content SHA-256, idempotency key, expiry);
 2. the manager sees the exact content (web *Approbations* tab or Telegram `/approve <id>`);
@@ -139,14 +137,6 @@ python eval/run_final_eval.py            # ~150 scenarios -> eval/results/final_
 
 Bearer tokens stored as SHA-256 · roles and groups checked in the API and in the MCP server · document access
 filtered inside every vector query and on every page/figure · documents, OCR, photos and MCP results treated as
-data (prompt sanitisation, observations cleaned of interpretations) · signed approvals bound to content, user and
+data · signed approvals bound to content, user and
 expiry · idempotent ticket creation · per-user rate limits · 8 MB images · ≤ 6 model / ≤ 3 MCP calls · metadata-only
 logs · secrets only from `.env` / environment (git-ignored). See [docs/SECURITY.md](docs/SECURITY.md).
-
-## Known limitations
-
-See the final report. In short: Qwen2.5-VL runs on CPU through Ollama on the 6 GB GPU (≈ 30 s per photo, ≈ 2 min
-on a cold start), so the 60 s budget is not met for photo requests and the optional evidence check is skipped
-when the budget is exceeded; Docker Compose was validated (`docker compose config`) but not run on this machine
-(Docker daemon not started); the Telegram bot was tested against the real API with the command logic, not on
-Telegram's servers (no bot token available); evaluation photos are synthetic.
